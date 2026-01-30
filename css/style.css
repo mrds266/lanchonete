@@ -1,0 +1,124 @@
+/* Padrão de Computador */
+
+@media  (max-width:4096px){
+    body{
+        background-color: aqua;
+    }
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* Padrão de Tablet */
+
+@media (max-width:768px){
+    
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
+
+/* Padrão de Celular */
+@media  (max-width:430px){
+    body{
+
+        background-color:rgba(255, 140, 0, 0.87);
+
+    }
+    header{
+
+        margin-top: 10px;
+        margin-left: 10px;
+
+    }
+    header .mt{
+
+        height:25px ;
+        width: 25px;
+        
+    }
+
+    .mg1{
+
+        margin-left: 250px;
+        margin-right: 10PX;
+
+    }
+     .logo{
+
+        height:100px;
+        width: 200px;
+
+     }
+
+    .s1 img{
+
+        border-radius: 50px;
+        outline: 3px solid rgba(136, 135, 135, 0.897); /*semelhante a uma borda*/
+        width: 40px;
+        height: 40px;
+        outline-offset: 1px; /*afastamento do outline*/
+
+    }
+    .nossos{
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+
+    .slider{
+
+        width: 100%;
+        overflow: hidden;
+        height: 250px;
+
+    }
+    .slide_principal{
+        display: flex;
+        width: 200%;
+
+    }
+    .slidee{
+        width: 50%;
+        transition:  margin-left 2s;
+        margin-top: 20px;
+    }
+
+    
+    .slider input{
+        display: none;
+    }
+    .quatradinhos{
+        text-align: center;
+        margin-top: -42;
+    }
+    .quatradinhos label{
+        margin-left: 5%;
+        margin-right: 5px;
+        color: white;
+    }
+    
+
+    #bola1:checked ~ .primeiro{
+        margin-left: 0%;
+    }
+     #bola2:checked ~ .primeiro{
+        margin-left: -50%;
+    }
+
+    .quatradinhos img{
+
+        width: 5%;
+
+    }
+
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+
